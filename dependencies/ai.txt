@@ -1,0 +1,6 @@
+anthropic
+huggingface-hub
+openai
+sentence-transformers
+tiktoken
+transformers
