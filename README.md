@@ -3,11 +3,17 @@
 ## Complete Project Documentation
 
 **Project:** Python Practice Vault
+
 **Purpose:** Offline Python learning, practice, repository management, dependency management, analysis, and progress tracking
-**Location:** `D:\DataScience\python-practice-vault`
+
+**Location:** `your desired location`
+
 **Current Repository Count:** 138 repositories detected during the latest scan
+
 **Development Approach:** Local/offline-first
+
 **Initial Development Environment:** Codex
+
 **Documentation Status:** Master documentation
 
 ---
