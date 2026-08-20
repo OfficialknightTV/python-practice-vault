@@ -8,19 +8,15 @@ __pycache__/
 venv/
 env/
 
-# Secrets / credentials
-.env
-access.txt
-*.key
-*.pem
-
-# Generated project data
+# Downloaded / generated project data
+projects/
 sorted-projects/
 projects-manifest.csv
 
-# Temporary files
+# Local files
+access.txt
 write-test.txt
 
-# Generated images / temporary guide assets
+# Generated guide images
 guide-check-*.png
 guide-page-*.png
