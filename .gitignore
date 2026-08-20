@@ -87,3 +87,6 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+# Local-only learning and sorting data
+learning/
+sorted-projects/
