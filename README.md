@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/mbani/MBANI_ICON_METALLIC_TRANSPARENT.svg" width="105" alt="MBANI icon">
+</p>
+
 # Python Practice Vault
 
 Local Python tools for organizing learning repositories, generating learning metadata, and managing per-project environments.
@@ -41,3 +45,7 @@ Planned improvements: fixture-based tests, reproducible dependency manifests, do
 ## Documentation precedence
 
 This README describes the inspected code. [Historical README](docs/HISTORICAL-README.md), older documentation files, the curriculum, and PDF guide preserve earlier context and may contain stale V5 labels, local paths, or repository counts. Treat those as history, not current verification. Do not publish local learning logs, environment reports, or third-party source collections without a privacy and rights review.
+
+<p align="center">
+  <img src="assets/mbani/MBANI_LABS_WORDMARK_METALLIC_TRANSPARENT.svg" width="540" alt="MBANI Labs">
+</p>
